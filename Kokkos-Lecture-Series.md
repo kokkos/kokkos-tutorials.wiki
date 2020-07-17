@@ -5,6 +5,7 @@
 The following  Kokkos Lecture Series presents an extensive introduction into everything necessary to start using Kokkos to write performance portable code. This Kokkos Lecture Series consist of a 2-hour lectures and associated exercises. If you have question please join the our slack channel at https://kokkosteam.slack.com
 
 The first instance of the training is currently running. We will update this page with links to the recording, and Q&A.
+For updates and question please see: https://github.com/kokkos/kokkos-tutorials/issues/38
 
 ## Contents of the Tutorial
 
@@ -51,4 +52,3 @@ This is a preliminary outline of the training. We are keeping a 9th day in reser
 - No-cost registration is necessary, meeting password will be send to registrants.
 - For the exercises access to an NVIDIA GPU system or AMD GPU system with up-to-date software stack is recommended. 
 
-For updates and questions visit: https://github.com/kokkos/kokkos-tutorials/issues/38
