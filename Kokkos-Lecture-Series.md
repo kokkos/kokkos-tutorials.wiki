@@ -6,7 +6,7 @@ The following  Kokkos Lecture Series presents an extensive introduction into eve
 
 The first instance of the training is currently running. We will update this page with links to the recording, and Q&A when they become available. For updates and questions on the currently running series please visit: https://github.com/kokkos/kokkos-tutorials/issues/38
 
-### Office Hours Tuesday 3-5PM ET: [see below](https://github.com/kokkos/kokkos-tutorials/issues/38#issuecomment-661391100)
+### Office Hours Tuesday 3-5PM ET: [login-info](https://github.com/kokkos/kokkos-tutorials/issues/38#issuecomment-661391100)
 
 ## Contents of the Tutorial
 
