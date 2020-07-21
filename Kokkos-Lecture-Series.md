@@ -12,7 +12,7 @@ The first instance of the training is currently running. We will update this pag
 
 This is a preliminary outline of the training. We are keeping a 9th day in reserve for anticipated schedule slippage. The lectures will be held Fridays: 10:00-12:00 MT (12:00-14:00 ET; 9:00-11:00 PT).
 
-- Module 1: Introduction 07/17/2020 [ [Recording](https://youtu.be/rUIcWtFU5qM) ] [ [Q&A](https://github.com/kokkos/kokkos-tutorials/wiki/Kokkos-Lecture-Series:-Module-1-Q&A) ]
+- Module 1: Introduction 07/17/2020 [ [Slides](https://github.com/kokkos/kokkos-tutorials/blob/main/LectureSeries/KokkosTutorial_01_Introduction.pdf) ] [ [Recording](https://youtu.be/rUIcWtFU5qM) ] [ [Q&A](https://github.com/kokkos/kokkos-tutorials/wiki/Kokkos-Lecture-Series:-Module-1-Q&A) ]
   - Introduction
   - Data parallel execution patterns 
   - How to build
