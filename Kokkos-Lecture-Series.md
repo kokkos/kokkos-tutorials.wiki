@@ -1,4 +1,4 @@
-# Kokkos Lecture Series 
+# The Kokkos Lectures
 
 *First Held: July-September 2020*
 
