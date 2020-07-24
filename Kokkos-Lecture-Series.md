@@ -2,13 +2,13 @@
 
 *First Held: July-September 2020*
 
-The following  Kokkos Lecture Series presents an extensive introduction into everything necessary to start using Kokkos to write performance portable code. This Kokkos Lecture Series consist of a 2-hour lectures and associated exercises. If you have question please join our slack channel at https://kokkosteam.slack.com
+The following  Kokkos Lecture series presents an extensive introduction into everything necessary to start using Kokkos to write performance portable code. The Kokkos Lectures consist of 2-hour lectures and associated exercises. If you have question please join our slack channel at https://kokkosteam.slack.com
 
 The first instance of the training is currently running. We will update this page with links to the recording, and Q&A when they become available. For updates and questions on the currently running series please visit: https://github.com/kokkos/kokkos-tutorials/issues/38
 
 ### Office Hours Tuesday 3-5PM ET: [login-info](https://github.com/kokkos/kokkos-tutorials/issues/38#issuecomment-661391100)
 
-## Contents of the Tutorial
+## Contents of the Lectures
 
 This is a preliminary outline of the training. We are keeping a 9th day in reserve for anticipated schedule slippage. The lectures will be held Fridays: 10:00-12:00 MT (12:00-14:00 ET; 9:00-11:00 PT).
 
