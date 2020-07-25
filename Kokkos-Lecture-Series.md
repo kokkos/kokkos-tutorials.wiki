@@ -16,7 +16,7 @@ This is a preliminary outline of the training. We are keeping a 9th day in reser
   - Introduction
   - Data parallel execution patterns 
   - How to build
-- Module 2:  Views and Spaces 07/24/2020 [ [Slides](https://github.com/kokkos/kokkos-tutorials/blob/main/LectureSeries/KokkosTutorial_02_ViewsAndSpaces.pdf) ] [ [Recording](https://youtu.be/O-asHTtO7O4) ]
+- Module 2:  Views and Spaces 07/24/2020 [ [Slides](https://github.com/kokkos/kokkos-tutorials/blob/main/LectureSeries/KokkosTutorial_02_ViewsAndSpaces.pdf) ] [ [Recording](https://youtu.be/O-asHTtO7O4) ] [ [Q&A](https://github.com/kokkos/kokkos-tutorials/wiki/The-Kokkos-Lectures:-Module-2-Q&A) ]
   - Views 
   - Memory Space and Execution Spaces 
   - Memory access patterns (Layouts)
