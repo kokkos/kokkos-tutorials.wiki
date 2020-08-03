@@ -21,7 +21,7 @@ This is a preliminary outline of the training. We are keeping a 9th day in reser
   - Memory Space and Execution Spaces 
   - Memory access patterns (Layouts)
   - Advanced Reductions
-- Module 3: Data Structures and MDRange 07/31/2020
+- Module 3: Data Structures and MDRange 07/31/2020 [ [Slides](https://github.com/kokkos/kokkos-tutorials/blob/main/LectureSeries/KokkosTutorial_03_MDRangeMoreViews.pdf) ] [ [Recording](https://youtu.be/nGyJS8u-6GY) ] [ [Q&A](https://github.com/kokkos/kokkos-tutorials/wiki/The-Kokkos-Lectures:-Module-3-Q&A) ]
   - Subview 
   - MDRange
   - Dual View
