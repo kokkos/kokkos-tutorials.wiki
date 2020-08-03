@@ -18,10 +18,10 @@ This is a preliminary outline of the training. We are keeping a 9th day in reser
   - [Data parallel patterns](https://www.youtube.com/watch?v=rUIcWtFU5qM&feature=youtu.be&t=3000)
   - [Building Applications with Kokkos](https://www.youtube.com/watch?v=rUIcWtFU5qM&feature=youtu.be&t=4986)
 - Module 2:  Views and Spaces 07/24/2020 [ [Slides](https://github.com/kokkos/kokkos-tutorials/blob/main/LectureSeries/KokkosTutorial_02_ViewsAndSpaces.pdf) ] [ [Recording](https://youtu.be/O-asHTtO7O4) ] [ [Q&A](https://github.com/kokkos/kokkos-tutorials/wiki/The-Kokkos-Lectures:-Module-2-Q&A) ]
-  - Views 
-  - Memory Space and Execution Spaces 
-  - Memory access patterns (Layouts)
-  - Advanced Reductions
+  - [Views](https://www.youtube.com/watch?v=O-asHTtO7O4&feature=youtu.be&t=1413)
+  - [Execution and Memory Spaces](https://www.youtube.com/watch?v=O-asHTtO7O4&feature=youtu.be&t=2390)
+  - [Managing memory access patterns for performance portability](https://www.youtube.com/watch?v=O-asHTtO7O4&feature=youtu.be&t=4336)
+  - [Advanced Reductions](https://www.youtube.com/watch?v=O-asHTtO7O4&feature=youtu.be&t=5592)
 - Module 3: Data Structures and MDRange 07/31/2020 [ [Slides](https://github.com/kokkos/kokkos-tutorials/blob/main/LectureSeries/KokkosTutorial_03_MDRangeMoreViews.pdf) ] [ [Recording](https://youtu.be/nGyJS8u-6GY) ] [ [Q&A](https://github.com/kokkos/kokkos-tutorials/wiki/The-Kokkos-Lectures:-Module-3-Q&A) ]
   - Subview 
   - MDRange
