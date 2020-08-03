@@ -23,11 +23,12 @@ This is a preliminary outline of the training. We are keeping a 9th day in reser
   - [Managing memory access patterns for performance portability](https://www.youtube.com/watch?v=O-asHTtO7O4&feature=youtu.be&t=4336)
   - [Advanced Reductions](https://www.youtube.com/watch?v=O-asHTtO7O4&feature=youtu.be&t=5592)
 - Module 3: Data Structures and MDRange 07/31/2020 [ [Slides](https://github.com/kokkos/kokkos-tutorials/blob/main/LectureSeries/KokkosTutorial_03_MDRangeMoreViews.pdf) ] [ [Recording](https://youtu.be/nGyJS8u-6GY) ] [ [Q&A](https://github.com/kokkos/kokkos-tutorials/wiki/The-Kokkos-Lectures:-Module-3-Q&A) ]
-  - Subview 
-  - MDRange
-  - Dual View
-  - Atomics
-  - Scatter View
+  - [Tightly Nested Loops with
+MDRangePolicy](https://www.youtube.com/watch?v=nGyJS8u-6GY&feature=youtu.be&t=1319)
+  - [Subviews: Taking slices of Views](https://www.youtube.com/watch?v=nGyJS8u-6GY&feature=youtu.be&t=2185) 
+  - [Unmanaged Views: Dealing with external memory](https://www.youtube.com/watch?v=nGyJS8u-6GY&feature=youtu.be&t=3189)
+  - [Thread safety and atomic operations](https://www.youtube.com/watch?v=nGyJS8u-6GY&feature=youtu.be&t=3901)
+  - [DualView](https://www.youtube.com/watch?v=nGyJS8u-6GY&feature=youtu.be&t=5465)
 - Module 4: Hierarchical Parallelism 08/07/2020
   - Hierarchical parallelism 
   - Scratch Space
