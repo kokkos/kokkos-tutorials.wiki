@@ -13,9 +13,10 @@ The first instance of the training is currently running. We will update this pag
 This is a preliminary outline of the training. We are keeping a 9th day in reserve for anticipated schedule slippage. The lectures will be held Fridays: 10:00-12:00 MT (12:00-14:00 ET; 9:00-11:00 PT).
 
 - Module 1: Introduction 07/17/2020 [ [Slides](https://github.com/kokkos/kokkos-tutorials/blob/main/LectureSeries/KokkosTutorial_01_Introduction.pdf) ] [ [Recording](https://youtu.be/rUIcWtFU5qM) ] [ [Q&A](https://github.com/kokkos/kokkos-tutorials/wiki/The-Kokkos-Lectures:-Module-1-Q&A) ]
-  - Introduction
-  - Data parallel execution patterns 
-  - How to build
+  - [Introduction](https://www.youtube.com/watch?v=rUIcWtFU5qM&feature=youtu.be&t=698)
+  - [Concepts for Data Parallelism](https://www.youtube.com/watch?v=rUIcWtFU5qM&feature=youtu.be&t=2481)
+  - [Data parallel patterns](https://www.youtube.com/watch?v=rUIcWtFU5qM&feature=youtu.be&t=3000)
+  - [Building Applications with Kokkos](https://www.youtube.com/watch?v=rUIcWtFU5qM&feature=youtu.be&t=4986)
 - Module 2:  Views and Spaces 07/24/2020 [ [Slides](https://github.com/kokkos/kokkos-tutorials/blob/main/LectureSeries/KokkosTutorial_02_ViewsAndSpaces.pdf) ] [ [Recording](https://youtu.be/O-asHTtO7O4) ] [ [Q&A](https://github.com/kokkos/kokkos-tutorials/wiki/The-Kokkos-Lectures:-Module-2-Q&A) ]
   - Views 
   - Memory Space and Execution Spaces 
