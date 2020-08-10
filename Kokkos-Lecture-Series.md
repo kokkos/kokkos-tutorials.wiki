@@ -29,7 +29,7 @@ MDRangePolicy](https://www.youtube.com/watch?v=nGyJS8u-6GY&feature=youtu.be&t=13
   - [Unmanaged Views: Dealing with external memory](https://www.youtube.com/watch?v=nGyJS8u-6GY&feature=youtu.be&t=3189)
   - [Thread safety and atomic operations](https://www.youtube.com/watch?v=nGyJS8u-6GY&feature=youtu.be&t=3901)
   - [DualView](https://www.youtube.com/watch?v=nGyJS8u-6GY&feature=youtu.be&t=5465)
-- Module 4: Hierarchical Parallelism 08/07/2020
+- Module 4: Hierarchical Parallelism 08/07/2020 [ [Slides](https://github.com/kokkos/kokkos-tutorials/blob/main/LectureSeries/KokkosTutorial_04_HierarchicalParallelism.pdf) ] [ [Recording](https://youtu.be/s9ecpeWRePs) ] 
   - Hierarchical parallelism 
   - Scratch Space
   - UniqueToken
