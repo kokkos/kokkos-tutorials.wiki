@@ -30,9 +30,9 @@ MDRangePolicy](https://www.youtube.com/watch?v=nGyJS8u-6GY&feature=youtu.be&t=13
   - [Thread safety and atomic operations](https://www.youtube.com/watch?v=nGyJS8u-6GY&feature=youtu.be&t=3901)
   - [DualView](https://www.youtube.com/watch?v=nGyJS8u-6GY&feature=youtu.be&t=5465)
 - Module 4: Hierarchical Parallelism 08/07/2020 [ [Slides](https://github.com/kokkos/kokkos-tutorials/blob/main/LectureSeries/KokkosTutorial_04_HierarchicalParallelism.pdf) ] [ [Recording](https://youtu.be/s9ecpeWRePs) ] 
-  - Hierarchical parallelism 
-  - Scratch Space
-  - UniqueToken
+  - [Hierarchical parallelism](https://www.youtube.com/watch?v=s9ecpeWRePs&feature=youtu.be&t=2036)
+  - [Scratch memory](https://www.youtube.com/watch?v=s9ecpeWRePs&feature=youtu.be&t=4333)
+  - [Unique Token](https://www.youtube.com/watch?v=s9ecpeWRePs&feature=youtu.be&t=5615)
 - Module 5: Streams, Tasking and SIMD 08/14/2020
   - Stream Integration 
   - Tasking
