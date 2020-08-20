@@ -34,9 +34,9 @@ MDRangePolicy](https://www.youtube.com/watch?v=nGyJS8u-6GY&feature=youtu.be&t=13
   - [Scratch memory](https://www.youtube.com/watch?v=s9ecpeWRePs&feature=youtu.be&t=4333)
   - [Unique Token](https://www.youtube.com/watch?v=s9ecpeWRePs&feature=youtu.be&t=5615)
 - Module 5: Streams, Tasking and SIMD 08/14/2020 [ [Slides](https://github.com/kokkos/kokkos-tutorials/blob/main/LectureSeries/KokkosTutorial_05_SIMDStreamsTasking.pdf) ] [ [Recording]( https://youtu.be/xEAyOod57-c ) ] [ [Q&A](https://github.com/kokkos/kokkos-tutorials/wiki/The-Kokkos-Lectures:-Module-5-Q&A) ]
-  - Stream Integration 
-  - Tasking
-  - SIMD
+  - [SIMD](https://www.youtube.com/watch?v=xEAyOod57-c&feature=youtu.be&t=1510)
+  - [Asynchronicity and Streams](https://www.youtube.com/watch?v=xEAyOod57-c&feature=youtu.be&t=2949) 
+  - [Task parallelism](https://www.youtube.com/watch?v=xEAyOod57-c&feature=youtu.be&t=4541)
 - Module 6: MPI and PGAS 08/21/2020
   - Fortran and Python Interop
   - MPI
