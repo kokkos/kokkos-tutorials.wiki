@@ -37,7 +37,7 @@ MDRangePolicy](https://www.youtube.com/watch?v=nGyJS8u-6GY&feature=youtu.be&t=13
   - [SIMD](https://www.youtube.com/watch?v=xEAyOod57-c&feature=youtu.be&t=1510)
   - [Asynchronicity and Streams](https://www.youtube.com/watch?v=xEAyOod57-c&feature=youtu.be&t=2949) 
   - [Task parallelism](https://www.youtube.com/watch?v=xEAyOod57-c&feature=youtu.be&t=4541)
-- Module 6: Fortran, Python, MPI and PGAS 08/21/2020 [ [Slides](https://github.com/kokkos/kokkos-tutorials/blob/main/LectureSeries/KokkosTutorial_06_FortranPythonMPIAndPGAS.pdf) ] [ Recording ] [ [Q&A](https://github.com/kokkos/kokkos-tutorials/wiki/The-Kokkos-Lectures:-Module-6-Q&A) ]
+- Module 6: Fortran, Python, MPI and PGAS 08/21/2020 [ [Slides](https://github.com/kokkos/kokkos-tutorials/blob/main/LectureSeries/KokkosTutorial_06_FortranPythonMPIAndPGAS.pdf) ] [ [ Recording ](https://youtu.be/1J3JQ3d3cRc) ] [ [Q&A](https://github.com/kokkos/kokkos-tutorials/wiki/The-Kokkos-Lectures:-Module-6-Q&A) ]
   - Fortran and Python Interoperability
   - Mixing MPI and Kokkos
   - PGAS support for Kokkos
