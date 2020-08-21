@@ -37,7 +37,7 @@ MDRangePolicy](https://www.youtube.com/watch?v=nGyJS8u-6GY&feature=youtu.be&t=13
   - [SIMD](https://www.youtube.com/watch?v=xEAyOod57-c&feature=youtu.be&t=1510)
   - [Asynchronicity and Streams](https://www.youtube.com/watch?v=xEAyOod57-c&feature=youtu.be&t=2949) 
   - [Task parallelism](https://www.youtube.com/watch?v=xEAyOod57-c&feature=youtu.be&t=4541)
-- Module 6: MPI and PGAS 08/21/2020
+- Module 6: MPI and PGAS 08/21/2020 [ [Slides](https://github.com/kokkos/kokkos-tutorials/blob/main/LectureSeries/KokkosTutorial_06_FortranPythonMPIAndPGAS.pdf) ]
   - Fortran and Python Interop
   - MPI
   - PGAS
