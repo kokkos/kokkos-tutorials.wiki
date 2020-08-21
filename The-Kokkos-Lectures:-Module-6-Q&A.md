@@ -1,5 +1,5 @@
 # General Kokkos
-### Will kokkos arrays in cuda space work with Pyhton, i.e. cupy?
+### Will Kokkos arrays in Cuda space work with Pyhton, i.e. cupy?
 - Yes, that should work.
 
 ### What is the minimal supported Kokkos version to support Python Interop?
