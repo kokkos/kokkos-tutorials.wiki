@@ -37,15 +37,15 @@ MDRangePolicy](https://www.youtube.com/watch?v=nGyJS8u-6GY&feature=youtu.be&t=13
   - [SIMD](https://www.youtube.com/watch?v=xEAyOod57-c&feature=youtu.be&t=1510)
   - [Asynchronicity and Streams](https://www.youtube.com/watch?v=xEAyOod57-c&feature=youtu.be&t=2949) 
   - [Task parallelism](https://www.youtube.com/watch?v=xEAyOod57-c&feature=youtu.be&t=4541)
-- Module 6: Fortran, Python, MPI and PGAS 08/21/2020 [ [Slides](https://github.com/kokkos/kokkos-tutorials/blob/main/LectureSeries/KokkosTutorial_06_FortranPythonMPIAndPGAS.pdf) ]
+- Module 6: Fortran, Python, MPI and PGAS 08/21/2020 [ [Slides](https://github.com/kokkos/kokkos-tutorials/blob/main/LectureSeries/KokkosTutorial_06_FortranPythonMPIAndPGAS.pdf) ] [ Recording ] [ [Q&A](https://github.com/kokkos/kokkos-tutorials/wiki/The-Kokkos-Lectures:-Module-6-Q&A) ]
   - Fortran and Python Interoperability
   - Mixing MPI and Kokkos
   - PGAS support for Kokkos
-- Module 7: Tools 08/28/2020
+- Module 7: Tools 08/28/2020 [ Slides ] [ Recording ] [ [Q&A](https://github.com/kokkos/kokkos-tutorials/wiki/The-Kokkos-Lectures:-Module-7-Q&A) ]
   - Profiling
   - Tuning
   - Static Analysis
-- Module 8: Kokkos Kernels 09/04/2020
+- Module 8: Kokkos Kernels 09/04/2020 [ Slides ] [ Recording ] [ [Q&A](https://github.com/kokkos/kokkos-tutorials/wiki/The-Kokkos-Lectures:-Module-8-Q&A) ]
   - BLAS
   - Sparse BLAS
 - Backup Day: 09/11/2020
