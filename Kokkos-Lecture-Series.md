@@ -38,9 +38,10 @@ MDRangePolicy](https://www.youtube.com/watch?v=nGyJS8u-6GY&feature=youtu.be&t=13
   - [Asynchronicity and Streams](https://www.youtube.com/watch?v=xEAyOod57-c&feature=youtu.be&t=2949) 
   - [Task parallelism](https://www.youtube.com/watch?v=xEAyOod57-c&feature=youtu.be&t=4541)
 - Module 6: Fortran, Python, MPI and PGAS 08/21/2020 [ [Slides](https://github.com/kokkos/kokkos-tutorials/blob/main/LectureSeries/KokkosTutorial_06_FortranPythonMPIAndPGAS.pdf) ] [ [ Recording ](https://youtu.be/1J3JQ3d3cRc) ] [ [Q&A](https://github.com/kokkos/kokkos-tutorials/wiki/The-Kokkos-Lectures:-Module-6-Q&A) ]
-  - Fortran and Python Interoperability
-  - Mixing MPI and Kokkos
-  - PGAS support for Kokkos
+  - [Fortran InterOp](https://www.youtube.com/watch?v=1J3JQ3d3cRc&feature=youtu.be&t=1298)
+  - [Python InterOp](https://www.youtube.com/watch?v=1J3JQ3d3cRc&feature=youtu.be&t=2115)
+  - [MPI - Kokkos Interoperability](https://www.youtube.com/watch?v=1J3JQ3d3cRc&feature=youtu.be&t=2732)
+  - [Kokkos Remote Spaces: Support for PGAS in Kokkos](https://www.youtube.com/watch?v=1J3JQ3d3cRc&feature=youtu.be&t=5050)
 - Module 7: Tools 08/28/2020 [ Slides ] [ Recording ] [ [Q&A](https://github.com/kokkos/kokkos-tutorials/wiki/The-Kokkos-Lectures:-Module-7-Q&A) ]
   - Profiling
   - Tuning
