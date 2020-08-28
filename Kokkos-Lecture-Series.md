@@ -42,7 +42,7 @@ MDRangePolicy](https://www.youtube.com/watch?v=nGyJS8u-6GY&feature=youtu.be&t=13
   - [Python InterOp](https://www.youtube.com/watch?v=1J3JQ3d3cRc&feature=youtu.be&t=2115)
   - [MPI - Kokkos Interoperability](https://www.youtube.com/watch?v=1J3JQ3d3cRc&feature=youtu.be&t=2732)
   - [Kokkos Remote Spaces: Support for PGAS in Kokkos](https://www.youtube.com/watch?v=1J3JQ3d3cRc&feature=youtu.be&t=5050)
-- Module 7: Tools 08/28/2020 [ Slides ] [ Recording ] [ [Q&A](https://github.com/kokkos/kokkos-tutorials/wiki/The-Kokkos-Lectures:-Module-7-Q&A) ]
+- Module 7: Tools 08/28/2020 [ [Slides](https://github.com/kokkos/kokkos-tutorials/blob/main/LectureSeries/KokkosTutorial_07_Tools.pdf) ] [ Recording ] [ [Q&A](https://github.com/kokkos/kokkos-tutorials/wiki/The-Kokkos-Lectures:-Module-7-Q&A) ]
   - Profiling
   - Tuning
   - Static Analysis
