@@ -42,10 +42,12 @@ MDRangePolicy](https://www.youtube.com/watch?v=nGyJS8u-6GY&feature=youtu.be&t=13
   - [Python InterOp](https://www.youtube.com/watch?v=1J3JQ3d3cRc&feature=youtu.be&t=2115)
   - [MPI - Kokkos Interoperability](https://www.youtube.com/watch?v=1J3JQ3d3cRc&feature=youtu.be&t=2732)
   - [Kokkos Remote Spaces: Support for PGAS in Kokkos](https://www.youtube.com/watch?v=1J3JQ3d3cRc&feature=youtu.be&t=5050)
-- Module 7: Tools 08/28/2020 [ [Slides](https://github.com/kokkos/kokkos-tutorials/blob/main/LectureSeries/KokkosTutorial_07_Tools.pdf) ] [ Recording ] [ [Q&A](https://github.com/kokkos/kokkos-tutorials/wiki/The-Kokkos-Lectures:-Module-7-Q&A) ]
-  - Profiling
-  - Tuning
-  - Static Analysis
+- Module 7: Tools 08/28/2020 [ [Slides](https://github.com/kokkos/kokkos-tutorials/blob/main/LectureSeries/KokkosTutorial_07_Tools.pdf) ] [ [Recording](https://www.youtube.com/watch?v=MH6zFYGw0HU) ] [ [Q&A](https://github.com/kokkos/kokkos-tutorials/wiki/The-Kokkos-Lectures:-Module-7-Q&A) ]
+  - [Kokkos Tools](https://www.youtube.com/watch?v=MH6zFYGw0HU&feature=youtu.be&t=1275)
+  - [Vendor and Independent Profiling GUIs](https://www.youtube.com/watch?v=MH6zFYGw0HU&feature=youtu.be&t=2996)
+  - [Tuning](https://www.youtube.com/watch?v=MH6zFYGw0HU&feature=youtu.be&t=3705)
+  - [Custom Tools](https://www.youtube.com/watch?v=MH6zFYGw0HU&feature=youtu.be&t=4960)
+  - [Clang Based Static Analysis](https://www.youtube.com/watch?v=MH6zFYGw0HU&feature=youtu.be&t=5697)
 - Module 8: Kokkos Kernels 09/04/2020 [ Slides ] [ Recording ] [ [Q&A](https://github.com/kokkos/kokkos-tutorials/wiki/The-Kokkos-Lectures:-Module-8-Q&A) ]
   - BLAS
   - Sparse BLAS
