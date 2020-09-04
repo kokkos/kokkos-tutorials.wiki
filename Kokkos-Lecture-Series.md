@@ -48,7 +48,7 @@ MDRangePolicy](https://www.youtube.com/watch?v=nGyJS8u-6GY&feature=youtu.be&t=13
   - [Tuning](https://www.youtube.com/watch?v=MH6zFYGw0HU&feature=youtu.be&t=3705)
   - [Custom Tools](https://www.youtube.com/watch?v=MH6zFYGw0HU&feature=youtu.be&t=4960)
   - [Clang Based Static Analysis](https://www.youtube.com/watch?v=MH6zFYGw0HU&feature=youtu.be&t=5697)
-- Module 8: Kokkos Kernels 09/04/2020 [ Slides ] [ Recording ] [ [Q&A](https://github.com/kokkos/kokkos-tutorials/wiki/The-Kokkos-Lectures:-Module-8-Q&A) ]
+- Module 8: Kokkos Kernels 09/04/2020 [ [Slides](https://github.com/kokkos/kokkos-tutorials/blob/main/LectureSeries/KokkosTutorial_08_KokkosKernels.pdf) ] [ Recording ] [ [Q&A](https://github.com/kokkos/kokkos-tutorials/wiki/The-Kokkos-Lectures:-Module-8-Q&A) ]
   - BLAS
   - Sparse BLAS
 - Backup Day: 09/11/2020
