@@ -49,9 +49,14 @@ MDRangePolicy](https://www.youtube.com/watch?v=nGyJS8u-6GY&feature=youtu.be&t=13
   - [Custom Tools](https://www.youtube.com/watch?v=MH6zFYGw0HU&feature=youtu.be&t=4960)
   - [Clang Based Static Analysis](https://www.youtube.com/watch?v=MH6zFYGw0HU&feature=youtu.be&t=5697)
 - Module 8: Kokkos Kernels 09/04/2020 [ [Slides](https://github.com/kokkos/kokkos-tutorials/blob/main/LectureSeries/KokkosTutorial_08_KokkosKernels.pdf) ] [ [Recording](https://www.youtube.com/watch?v=_qD4X66MQF8) ] [ [Q&A](https://github.com/kokkos/kokkos-tutorials/wiki/The-Kokkos-Lectures:-Module-8-Q&A) ]
-  - BLAS
-  - Sparse BLAS
-
+  - [Kokkos Kernels: Library Based Approach for Performance Portable Sparse/Dense linear algebra and Graph Kernels](https://www.youtube.com/watch?v=_qD4X66MQF8&feature=youtu.be&t=1166)
+  - [BLAS and LAPACK](https://www.youtube.com/watch?v=_qD4X66MQF8&feature=youtu.be&t=2045)
+  - [Batched BLAS and LAPACK](https://www.youtube.com/watch?v=_qD4X66MQF8&feature=youtu.be&t=2601)
+  - [Sparse Linear Algebra](https://www.youtube.com/watch?v=_qD4X66MQF8&feature=youtu.be&t=3490)
+  - [Graph Kernels](https://www.youtube.com/watch?v=_qD4X66MQF8&feature=youtu.be&t=4387)
+  - [Sparse Solvers](https://www.youtube.com/watch?v=_qD4X66MQF8&feature=youtu.be&t=4963)
+  - [Sparse Solvers 2](https://www.youtube.com/watch?v=_qD4X66MQF8&feature=youtu.be&t=5444)
+  - [Building Applications with Kokkos Kernels](https://www.youtube.com/watch?v=_qD4X66MQF8&feature=youtu.be&t=6237)
 ## How to Attend
 
 - The lecture series is available to everyone
