@@ -28,6 +28,7 @@ MDRangePolicy](https://www.youtube.com/watch?v=nGyJS8u-6GY&feature=youtu.be&t=13
   - [Subviews: Taking slices of Views](https://www.youtube.com/watch?v=nGyJS8u-6GY&feature=youtu.be&t=2185) 
   - [Unmanaged Views: Dealing with external memory](https://www.youtube.com/watch?v=nGyJS8u-6GY&feature=youtu.be&t=3189)
   - [Thread safety and atomic operations](https://www.youtube.com/watch?v=nGyJS8u-6GY&feature=youtu.be&t=3901)
+  - [ScatterView](https://www.youtube.com/watch?v=nGyJS8u-6GY&t=4884s)
   - [DualView](https://www.youtube.com/watch?v=nGyJS8u-6GY&feature=youtu.be&t=5465)
 - Module 4: Hierarchical Parallelism 08/07/2020 [ [Slides](https://github.com/kokkos/kokkos-tutorials/blob/main/LectureSeries/KokkosTutorial_04_HierarchicalParallelism.pdf) ] [ [Recording](https://youtu.be/s9ecpeWRePs) ] [ [Q&A](https://github.com/kokkos/kokkos-tutorials/wiki/The-Kokkos-Lectures:-Module-4-Q&A) ]
   - [Hierarchical parallelism](https://www.youtube.com/watch?v=s9ecpeWRePs&feature=youtu.be&t=2036)
