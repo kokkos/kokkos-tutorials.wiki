@@ -64,3 +64,16 @@ MDRangePolicy](https://www.youtube.com/watch?v=nGyJS8u-6GY&feature=youtu.be&t=13
 - No-cost registration is necessary, meeting password will be send to registrants.
 - For the exercises access to an NVIDIA GPU system or AMD GPU system with up-to-date software stack is recommended. 
 
+## Additional Lectures
+
+### Kokkos Tools Lecture Series
+
+This is an in-depth dive into the tools interface, with sections on autotuning, UVM profiling, and many other advanced topics
+
+- [Introduction](https://vimeo.com/manage/videos/594831584)
+- [Simple Tools](https://vimeo.com/manage/videos/594833133)
+- [Caliper](https://vimeo.com/manage/videos/594833868)
+- [Third Party Tools](https://vimeo.com/manage/videos/594834779)
+- [Autotuning](https://vimeo.com/manage/videos/594887603)
+- [Advanced Topics](https://vimeo.com/manage/videos/594887304)
+
